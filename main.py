@@ -1,6 +1,6 @@
 import os
 
-TEXT = "fix(auth): stop sessions expiring at login after TTL change; deployed Friday 5pm, on call till Monday"
+TEXT = "fix(auth): stop sessions expiring after TTL change; deployed Friday 5pm, on call till Monday"
 
 
 def main() -> None:
